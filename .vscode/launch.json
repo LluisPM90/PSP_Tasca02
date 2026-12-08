@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Simulació CyberAssembly",
+            "request": "launch",
+            "mainClass": "MainApp",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Prova de soldadura",
+            "request": "launch",
+            "mainClass": "ProvaSoldadura",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Prova de prioritat per bateria",
+            "request": "launch",
+            "mainClass": "ProvaPrioritatSoldadura",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Prova de la cinta transportadora",
+            "request": "launch",
+            "mainClass": "ProvaCintaTransportadora",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Prova del tauler de registre",
+            "request": "launch",
+            "mainClass": "ProvaTaulerRegistreCentral",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Prova de parada d'emergència",
+            "request": "launch",
+            "mainClass": "ProvaSupervisorCentral",
+            "console": "integratedTerminal"
+        }
+    ]
+}

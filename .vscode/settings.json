@@ -1,0 +1,5 @@
+{
+    "java.project.sourcePaths": ["src", "proves"],
+    "java.project.outputPath": "build",
+    "files.encoding": "utf8"
+}
